@@ -1,0 +1,169 @@
+html,
+body {
+    overflow: hidden;
+    /* Leállítja a görgetést csak a 404-es oldalon */
+}
+
+body.error-404 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+body .error-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 100vh;
+    background-color: #ffffff;
+    /* főoldalhoz illeszkedik */
+}
+
+section {
+    box-shadow: none;
+}
+
+.error-page .error {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    /* függőleges középre */
+    text-align: center;
+    gap: 10px;
+    width: 100%;
+    padding: 20px 0 30px 0;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(42, 58, 94, 0.06);
+    background: linear-gradient(135deg, #f0f4fa, #ffffff);
+    /*transition: transform 0.3s ease, box-shadow 0.3s ease;*/
+}
+
+
+.back-btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 12px;
+    margin-top: 20px;
+    background: #3e5488;
+    color: #fff;
+    border-radius: 10px;
+    font-size: 1.125rem;
+    font-weight: bold;
+    transition: background 0.2s;
+    width: 80%;
+}
+
+.back-btn:hover {
+    background: #1a2540;
+    transform: scale(1.03);
+}
+
+.error h1,
+.error h2,
+.error p {
+    margin: 0;
+    padding: 5px;
+}
+
+/* ---------- Tablet nézet - CTA gomb ---------- */
+
+@media (min-width: 600px) and (max-width:767px) {
+
+    .error h1,
+    .error h2,
+    .error p {
+        margin: 0;
+        padding: 10px;
+    }
+
+    .back-btn {
+        font-size: 1.375rem;
+        /* kb. 22px - mobilon 20px volt */
+        padding: 14px 0;
+        /* kicsit több tap-target */
+        max-width: 80%;
+        /* ne legyen túl nagy */
+        margin-top: 20px;
+        /* extra tér a gomb felett */
+    }
+}
+
+/* ---------- Laptop nézet 768px - 1024px ---------- */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+    .error-page .error {
+        max-width: 90%;
+        min-height: 100%;
+        gap: 20px;
+        padding: 40px 0 50px 0;
+    }
+
+    .error h1,
+    .error h2,
+    .error p {
+        margin: 0;
+        padding: 12px;
+    }
+
+    .back-btn {
+        width: 50%;
+        padding: 18px 0;
+        font-size: 1.625rem;
+        /* kb 26px*/
+    }
+}
+
+/* ---------- Desktop nézet 1025px - 1919px ---------- */
+@media (min-width: 1025px) and (max-width:1439px) {
+
+    .error-page .error {
+        max-width: 70%;
+        padding-top: 60px;
+        gap: 25px;
+    }
+
+    .back-btn {
+        font-size: 1.75rem;
+        /* kb. 28px, arányos a nagyobb címekhez */
+        padding: 16px 0;
+        max-width: 50%;
+        /* ne lógjon túl */
+        margin: 40px auto 50px auto;
+        /* kicsit több tér a gomb felett */
+    }
+}
+
+/*--------- nagyobb monitorok-------*/
+
+@media (min-width: 1440px) and (max-width: 1919px) {
+    .back-btn {
+        margin-bottom: 10px;
+        padding: 20px;
+        max-width: 600px;
+        /* gomb szélesség */
+        font-size: 2.625rem;
+    }
+}
+
+/* ---------- Nagy képernyő 1920px+ ---------- */
+@media screen and (min-width: 1920px) {
+
+    .error-page .error {
+        max-width: 60%;
+        gap: 40px;
+        padding: 60px 0 60px 0;
+    }
+
+    .back-btn {
+        margin-top: 20px;
+        padding: 25px;
+        max-width: 25%;
+        font-size: 2.375rem;
+    }
+}
