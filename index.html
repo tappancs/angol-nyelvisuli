@@ -1,12 +1,19 @@
 <!DOCTYPE html>
 <html lang="hu">
+<meta property="og:title" content="Angol Nyelvisuli – Online angol órák / tanfolyamok">
+<meta property="og:description" content="Tanulj angolul egyszerűen és hatékonyan! Kezdőknek, újrakezdőknek és haladóknak.">
+<meta property="og:image" content="https://i.postimg.cc/QM5S45Rq/csoportos-tanul-s-1.webp">
+<meta property="og:url" content="https://bokakrisztina.com/angol-nyelvisuli/">
+<meta property="og:type" content="website">
 
-<head>
+<head>  
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
     <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
     <link rel="stylesheet" type="text/css" href="nyelvi-suli.css">
     <link rel="stylesheet" type="text/css" href="general-style.css">
+    <link rel="stylesheet"type="text/css" href="cookie/cookie.css">
     <link rel="icon" href="https://i.postimg.cc/P54mhQRN/favicon.webp" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +21,7 @@
         href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script src="landingpages/message.js" defer></script>
-
+    <script src="cookie/cookie.js" defer></script>
     <title>Angol Online Nyelviskola</title>
 </head>
 
@@ -94,19 +101,19 @@
             </ul>
             <ul class="social-links">
                 <li>
-                    <a href="https://facebook.com/" target="_blank" aria-label="Facebook">
+                    <a href="https://facebook.com/Angol online nyelviskola" target="_blank" aria-label="Facebook">
                         <img src="https://i.postimg.cc/DZxXJ0jJ/facebookikon.webp" alt="Facebook" width="28"
                             height="28">
                     </a>
                 </li>
                 <li>
-                    <a href="https://instagram.com/" target="_blank" aria-label="Instagram">
+                    <a href="https://instagram.com/Angol online nyelviskola" target="_blank" aria-label="Instagram">
                         <img src="https://i.postimg.cc/h4H99z4T/instagram-logo-11zon.webp" alt="Instagram" width="28"
                             height="28">
                     </a>
                 </li>
                 <li>
-                    <a href="https://twitter.com/" target="_blank" aria-label="Twitter">
+                    <a href="https://twitter.com/Angol online nyelviskola" target="_blank" aria-label="Twitter">
                         <img src="https://i.postimg.cc/sDYZ7TNC/twitterlogo.webp" alt="Twitter" width="28" height="28">
                     </a>
                 </li>
@@ -115,6 +122,23 @@
         </section>
     </div>
     <section class="footer-wrapper">
+          <div class="share">
+              <h3>Oszd meg ezt az oldalt:</h3>
+                  <ul class="social-links">
+                <li>
+                    <a href="https://www.facebook.com/sharer/sharer.php?u=https://bokakrisztina.com/angol-nyelvisuli/" target="_blank" aria-label="Megosztás Facebookon">
+                        <img src="https://i.postimg.cc/DZxXJ0jJ/facebookikon.webp" alt="Facebook megosztás" width="28"
+                            height="28">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://twitter.com/intent/tweet?url=https://bokakrisztina.com/angol-nyelvisuli/" target="_blank" aria-label="Megosztás X-en">
+                        <img src="https://i.postimg.cc/sDYZ7TNC/twitterlogo.webp" alt="Twitter megosztás" width="28" height="28">
+
+                    </a>
+                </li>
+            </ul>
+            </div>
         <footer>
             <div class="footer-left">
                 <p>Copyright &copy; 2025 Minden jog fenntartva.</p>
@@ -124,6 +148,39 @@
             </div>
         </footer>
     </section>
+    
+<!-- COOKIE BANNER START -->
+
+    <div id="cookie-banner">
+    <h3 class="cookie-title">Az oldal sütiket használ a jobb működés érdekében. Kérlek válassz az alábbi lehetőségek közül.</h3>
+    <ul class="cookie-button">
+    <li><button class="cookie-btn cookie-accept" onclick="acceptCookies()">Elfogadom a sütiket</button></li>
+    <li><button class="cookie-btn cookie-customize" onclick="toggleCustomize()">Testreszabás</button></li>
+    <li><button class="cookie-btn cookie-reject" onclick="rejectCookies()">Nem kérek sütiket</button></li>
+    </ul>
+    <!-- Testreszabó panel -->
+    <div id="cookie-settings">
+        <h4>Süti beállítások</h4>
+
+        <label>
+            <input type="checkbox" name="necessary" checked disabled>
+            Szükséges sütik (mindig engedélyezve)
+        </label>
+
+        <label>
+            <input type="checkbox" id="stats-cb">
+            Statisztikai sütik
+        </label>
+
+        <label>
+            <input type="checkbox" id="marketing-cb">
+            Marketing sütik
+        </label>
+
+        <button id="save-settings-btn" class="cookie-btn" onclick="saveSettings()">Beállítások mentése</button>
+    </div>
+</div>
+
 </body>
 
 </html>
